@@ -341,6 +341,8 @@ We're building the most comprehensive directory of open source mobile applicatio
 
 - [**DeltaChat**](https://github.com/deltachat/deltachat-android) - Messenger app that works via email. Combines convenience of chat with reach and reliability of email.
 
+- [**yoio**](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based Android chatbot with no AI or LLM. It learns words from conversation and research, mounts its own replies with Markov chains and word blocks, and ships as a free MIT-licensed APK.
+
 ### Android Developer Tools
 
 - [**Termux**](https://github.com/termux/termux-app) - Terminal emulator and Linux environment for Android. Provides full package management and scripting capabilities without rooting.
